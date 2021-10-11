@@ -14,6 +14,7 @@ sgc.others.spectator
 sgc.others.adventure  
 
 
+
 ### Changing Your Own Gamemode
 
 sgc.self.creative  
