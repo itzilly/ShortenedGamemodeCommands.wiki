@@ -8,15 +8,15 @@ Each Gamemode has its own permission, so if you have "sgc.others.survival" then 
 
 ### Changing Other Player's Gamemodes
 
-sgc.others.creative
-sgc.others.survival
-sgc.others.spectator
-sgc.others.adventure
+sgc.others.creative  
+sgc.others.survival  
+sgc.others.spectator  
+sgc.others.adventure  
 
 
 ### Changing Your Own Gamemode
 
-sgc.self.creative
-sgc.self.survival
-sgc.self.spectator
-sgc.self.adventure
+sgc.self.creative  
+sgc.self.survival  
+sgc.self.spectator  
+sgc.self.adventure  
