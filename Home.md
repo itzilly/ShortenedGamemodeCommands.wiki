@@ -10,4 +10,4 @@ And Adventure Mode /gma
 
 
 
-If you would like to learn more about the extremely customizable _**permission**_ details (for use with a permissions manager plugin) then visit the [Plugins](https://github.com/itzilly/ShortenedGamemodeCommands/wiki/) page!
+If you would like to learn more about the extremely customizable _**permission**_ details (for use with a permissions manager plugin) then visit the [Plugins](https://github.com/itzilly/ShortenedGamemodeCommands/wiki/Permissions) page!
